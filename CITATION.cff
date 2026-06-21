@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this resource, please cite it as below."
+title: "The Open Post-Training Project (OPTP): The Definitive Guide to LLM Post-Training (2017-2026)"
+authors:
+  - family-names: "Raijada"
+    given-names: "Jaydeep"
+date-released: 2026-06-21
+license: "Apache-2.0 AND CC-BY-SA-4.0"
+repository-code: "TBD"
+keywords:
+  - llm
+  - post-training
+  - rlhf
+  - reinforcement-learning
+  - preference-optimization
+  - reasoning
+  - alignment
