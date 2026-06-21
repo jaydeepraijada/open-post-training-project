@@ -11,7 +11,7 @@ Tracking progress against the scope defined in [`CLAUDE_CONTEXT.md`](./CLAUDE_CO
 
 ## Book (`book/`)
 
-- [ ] 00-introduction
+- [x] 00-introduction (ambition, timeline, glossary, reading roadmap)
 - [ ] 01-foundations
 - [ ] 02-supervised-finetuning
 - [ ] 03-preference-learning
